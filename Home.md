@@ -2,7 +2,7 @@ Welcome to the chickencoop wiki!
 
 Kippenhok brainstorm de automatische vava:
  * functionaliteit:
-   ** als het donker deur toe (kippen zitten binnen)
+   * * * als het donker deur toe (kippen zitten binnen)
    ** deur veilig tegen vossen etc
    ** manueel sluiten/openen met knop
    ** volledig automatisch 
